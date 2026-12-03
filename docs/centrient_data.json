@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:59:41Z",
+ "generated_at": "2026-12-03T11:31:24Z",
  "ran": {
   "news": true,
   "data": true,
@@ -7,7 +7,7 @@
   "monthly": false
  },
  "statuses": {
-  "news": "14 new across 18 queries; 3 rotated out this hour",
+  "news": "33 new across 17 queries; 4 rotated out this hour",
   "regulators": "reg_fda_ia_6640=skipped (rotation); reg_fda_ia_6678=skipped (rotation); reg_edqm_ceps=skipped (rotation); reg_dgft=skipped (rotation); reg_ema_news=skipped (rotation); reg_mhra_alerts=skipped (rotation); reg_pib=skipped (rotation); reg_fedreg=skipped (rotation); reg_gacc_monthly=skipped (rotation); reg_nhsa=skipped (rotation); reg_mee=skipped (rotation); reg_cbgmeb=skipped (rotation); reg_cma_train=skipped (rotation); reg_whopq=skipped (rotation)",
   "chemicalbook": "partial: cb_cefalexin_rmb_t: no price pattern; cb_amoxicillin_rmb_t: no price pattern; cb_pengK_rmb_t: no price pattern; cb_pengK_ind_rmb_t: no price pattern; cb_7adca_rmb_t: no price pattern",
   "pharmacompass": "empty",
@@ -21,7 +21,7 @@
  "series": {
   "cb_6apa_rmb_t": {
    "latest": {
-    "date": "2026-11-30",
+    "date": "2026-12-02",
     "value": 330000.0,
     "unit": "RMB/t (list quote)"
    },
@@ -49,10 +49,6 @@
      "value": 330000.0
     },
     {
-     "date": "2026-11-13",
-     "value": 330000.0
-    },
-    {
      "date": "2026-11-27",
      "value": 330000.0
     },
@@ -70,27 +66,27 @@
     },
     {
      "date": "2026-11-30",
+     "value": 330000.0
+    },
+    {
+     "date": "2026-12-02",
      "value": 330000.0
     }
    ]
   },
   "dce_corn_rmb_t": {
    "latest": {
-    "date": "2026-12-02",
-    "value": 2169.0,
+    "date": "2026-12-03",
+    "value": 2176.0,
     "unit": "RMB/t (rt last/settle)"
    },
    "prev": {
-    "date": "2026-12-01",
-    "value": 2160.0
+    "date": "2026-12-02",
+    "value": 2169.0
    },
-   "delta_pct": 0.4,
+   "delta_pct": 0.3,
    "source": "sina:hq:nf_C0",
    "history_tail": [
-    {
-     "date": "2026-11-23",
-     "value": 2160.0
-    },
     {
      "date": "2026-11-24",
      "value": 2156.0
@@ -126,26 +122,26 @@
     {
      "date": "2026-12-02",
      "value": 2169.0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2176.0
     }
    ]
   },
   "dce_cornstarch_rmb_t": {
    "latest": {
-    "date": "2026-12-02",
-    "value": 2440.0,
+    "date": "2026-12-03",
+    "value": 2435.0,
     "unit": "RMB/t (rt last/settle)"
    },
    "prev": {
-    "date": "2026-12-01",
-    "value": 2423.0
+    "date": "2026-12-02",
+    "value": 2440.0
    },
-   "delta_pct": 0.7,
+   "delta_pct": -0.2,
    "source": "sina:hq:nf_CS0",
    "history_tail": [
-    {
-     "date": "2026-11-23",
-     "value": 2434.0
-    },
     {
      "date": "2026-11-24",
      "value": 2415.0
@@ -181,26 +177,26 @@
     {
      "date": "2026-12-02",
      "value": 2440.0
+    },
+    {
+     "date": "2026-12-03",
+     "value": 2435.0
     }
    ]
   },
   "fx_usdcny": {
    "latest": {
-    "date": "2026-12-01",
-    "value": 6.6646,
+    "date": "2026-12-02",
+    "value": 6.6605,
     "unit": "CNY per USD (ECB)"
    },
    "prev": {
-    "date": "2026-11-30",
-    "value": 6.6525
+    "date": "2026-12-01",
+    "value": 6.6646
    },
-   "delta_pct": 0.2,
+   "delta_pct": -0.1,
    "source": "api.frankfurter.dev",
    "history_tail": [
-    {
-     "date": "2026-11-20",
-     "value": 6.6777
-    },
     {
      "date": "2026-11-23",
      "value": 6.6647
@@ -236,26 +232,26 @@
     {
      "date": "2026-12-01",
      "value": 6.6646
+    },
+    {
+     "date": "2026-12-02",
+     "value": 6.6605
     }
    ]
   },
   "fx_usdeur": {
    "latest": {
-    "date": "2026-12-01",
-    "value": 0.91684,
+    "date": "2026-12-02",
+    "value": 0.92115,
     "unit": "EUR per USD (ECB)"
    },
    "prev": {
-    "date": "2026-11-30",
-    "value": 0.91794
+    "date": "2026-12-01",
+    "value": 0.91684
    },
-   "delta_pct": -0.1,
+   "delta_pct": 0.5,
    "source": "api.frankfurter.dev",
    "history_tail": [
-    {
-     "date": "2026-11-20",
-     "value": 0.90992
-    },
     {
      "date": "2026-11-23",
      "value": 0.91416
@@ -291,6 +287,10 @@
     {
      "date": "2026-12-01",
      "value": 0.91684
+    },
+    {
+     "date": "2026-12-02",
+     "value": 0.92115
     }
    ]
   }
