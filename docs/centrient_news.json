@@ -1,7 +1,84 @@
 {
- "generated_at": "2026-12-04T23:54:26Z",
+ "generated_at": "2026-12-05T07:41:41Z",
  "window_hours": 36,
  "items": [
+  {
+   "id": "bab28e138cc66d89",
+   "query": "cspc",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "AI赋能产业创新升级 - 新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFpnc09ORDlMc1czQm5tVHBZcjlPb3dYS2dlVUVUV1U3OTgwbUhPWEhTZWFqYXVZbjZQSmlnQ1VzNDZYT2otYzlPM3YyZTItZHZKNmZoUXRnMXVhWFJfVzROTmNyMkVVcGZvTVlNZzBvemNzVVlmRk56S1dKeUVaTXdqNEU5cWs?oc=5",
+   "source": "新浪财经",
+   "published": "Fri, 06 Nov 2026 08:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "1edc4f3b28680007",
+   "query": "weiqida",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "国药现代：预计前三季度归母净利润同比下降59.3%-63.05% - 新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85azNjM0lhaXY3cW1CSVo3ZlRSUFlwZkxKT3h4cGctWDYxcGlxdlF4TkNfZ2JlejlnaWltdV8zZWs0RmF5X28wYm96TUNPTEtPaF9YSXVGejFtcEREUGNFMjlkdWh2NUtVeTkyOVFvRkpLaThTcmxzLQ?oc=5",
+   "source": "新浪财经",
+   "published": "Wed, 14 Oct 2026 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "526e2bbac40a1244",
+   "query": "ncpc",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "华北制药“2连板”后提示： 注射用硫酸链霉素收入占比小 - 东方财富网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00YUxkdlhPYUpWT0VYcGJMNGFPaFRQMXpES21pdGFCeTJUOW1EWWp5Q1RKVG52ZlFRN1dHT2JfSkcxSUVudVg4ZV9YaTJCMVBteTFxcUZBN3gtTk9fcHJyY1hQRk91Zw?oc=5",
+   "source": "东方财富网",
+   "published": "Fri, 09 Oct 2026 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "76d3695f6f2e4f02",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Crisis bij Vitesse Delft, dat steeds verder afglijdt in de derde klasse: ‘Dat gaat in de koppies zitten’ - AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNWRGbFE0ZWtRT0pNM19MMlNVcUVnV2dBejlnYl9BMERXM3JIMTJDaXlERmJwUVI5SncwQTlZeWZySzRtUG14SzNjRGZWN3hBRE5zOEdtR2N0VTlyRTZabWFEa3BWQjkwN0VCamhlajJCSi10M1Bxemh0WjJNTEJ3d252R3hybUtQSkxtYVFpSnNnYlpxZHhqWlRQTnV0b0FmbHMxcUJYS2dJWXJLQll0N3NFTnotX1Z6QmdFTS1PZFFYVVZiX1hzQUNzOHJxazg?oc=5",
+   "source": "AD.nl",
+   "published": "Mon, 02 Feb 2026 08:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "6ef4d5e001fd7a1d",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Met de glijbaan naar een etage lager, dit is het ‘gezinswonen’ van de toekomst: ‘Voelt lekker knus’ - AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYjRmb1JkaElXQ2xKUmdVc0x0OFQzZDFQT3VuVGtwM0VwLVNnSm9kTHh0VHFzT2JCSVE2RUxPTHNiZTRpRkkzR0hYVlNUd3RSbTBBWTJFVEF0enhmeVN0WHBLSVFHTVJWV0xBZU9zY1ZYT0VHcVdMZlFwV04zRklUSExPdXpvUjZnOXBSZVdrSnNiUl9KVkY4bmduZktrUDl6SmZGU1R6Y3YxSFdEcU9NU2FNaE94czZMY21NUEtBTjJOSUFkMHc?oc=5",
+   "source": "AD.nl",
+   "published": "Sun, 05 Apr 2026 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "bb3f3080c57560bc",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Pechtold als burgemeester, wat vindt Delft: ‘fantastische’ match of man die in ‘allergiezone’ zit? - AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ2hvY1FKM0Z5ck0ydVA1eFFGeHF4T3FtaFVydDhXbFlydUp1UWFaaThWby1rcHZlOGd0SkMtMER2V3R0RUdHSFRnenJ1MjRaLXlZZVhLd1dvNjUwemFlZVpRUjFUYkdqRzdzUkhteDhkazNQaGVQb0JxNHJWeFh1VGZJOVVZTHdLRjFJU0o2aXFnZTFqUk1ncGdHMF9TVVl6X3E5aEtNdFktMUc4U245MUQ2QlJLOG95WkpKZ1V3V0c0M3c?oc=5",
+   "source": "AD.nl",
+   "published": "Fri, 06 Jun 2025 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "3f13ed1aa8fa2ddc",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Mogelijke geluidsoverlast omgeving Biotech Campus Delft door sloopwerkzaamheden - Omroep Delft",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTZPVklRUzB3Z1AyZU1ITXhuTGdJN1NGaWZYbVQyd2dqMEV2X0FmSDJETkxjV2kwNXVIQU44V0FyTkZ6ajM2cW50MmJzYkExNkJsTXU2LTBTLTB4S3RVX0Y4TS1SNWhUTWRGZ204bTdMWnZWQndOcFh0TTBGV0V3cnMzV2l1U1JHeHVDZ1g5MWhfY1JKOXRodkZfQ1pQZldRckNUR3lqRzRjOGk1SEVBRzI4aGlDbnByN2diZktsblotSFU1dlE?oc=5",
+   "source": "Omroep Delft",
+   "published": "Tue, 30 Jun 2026 07:00:00 GMT",
+   "trip": false
+  },
   {
    "id": "080ee49479bc3a8b",
    "query": "cspc",
@@ -488,13 +565,13 @@
   }
  ],
  "counts_this_run": {
-  "centrient_core": 2,
-  "tul": 2,
-  "chuanning": 2,
+  "centrient_core": 4,
+  "tul": 0,
+  "chuanning": 0,
   "anglikang": 0,
-  "ncpc": 3,
+  "ncpc": 1,
   "aurobindo": 0,
-  "weiqida": 0,
+  "weiqida": 1,
   "lukang": 0,
   "cspc": 1,
   "chain_6apa": 0,
