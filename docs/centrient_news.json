@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-05T07:41:41Z",
+ "generated_at": "2026-12-05T17:11:51Z",
  "window_hours": 36,
  "items": [
+  {
+   "id": "4a0d7cc1dda1aa9d",
+   "query": "chuanning",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "川宁生物：2026年半年度报告 - Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDZQU01sVHpTMVVCeXlfTGhDSFVfamlCaGhDZjNZYTZKNTJBMjE5YnJLNFpWN2FSSjdhOGNnSjZDMUxIYzctbm1wMjhOcXpTa00yQUZrMEVLUHluUFJHLWljY3RPaXBfLTZWS1Q1OE5NSDRNVXpUN3hFSWZGZnJYT2JaSUlDbF9yck9aQkdmVHI2ZjZFdERr?oc=5",
+   "source": "Moomoo",
+   "published": "Sun, 30 Aug 2026 06:32:39 GMT",
+   "trip": false
+  },
+  {
+   "id": "b5d05675a672dce3",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Voor de korsetten in de lingeriewinkel van Leo en vrouw Conny kwamen dames uit de hele regio naar Delft - AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPY3VjWkRXVC1iU3R5Rlo0TG92emtHSWZmSWZaYkRHVWJ0Z2ZDUlc5cmVCZHo5cnFlMWN0MlV4UUwwS29fd2JybDJmNVo5TEM0SGRRWlN1T2k4a1ZTWVRTcnJlWUhoY0w5eWg2b2Z2UmNHR2RWbXRqX2xNeHM1bWQxS3NmVkNRWktVRms1eHA0T1FhTEVtOURGTkhlRktLSklrX2I2WXZoaTJsRHZDaWNLZWZUUTl1QVQ1Um04TGdfRWMxLTZJR2NsdHNuSFVPdHJLQUtF?oc=5",
+   "source": "AD.nl",
+   "published": "Mon, 09 Feb 2026 08:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "bf1c911d013a0b98",
+   "query": "centrient_core",
+   "route": "google:nl",
+   "lang": "nl",
+   "title": "Kim (23) en Ramon (24) runnen beste B&B van Nederland in Delfgauw: ‘Wij hebben zelf nooit weekend’ - AD.nl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQU9GU3lEcmNNNE11aEJpb1RCT2pfamNlcEN6emFXakF6bFp3MDZHeWt5ZEtURnRDaTR3UHB4RnRlTnNKVjJsMUo4MGF4XzN5dC1NTFhPbDEyUXZ6ZDVIR0lPQlJaeW0wYjZaTGlocVM4ektMdHZEbjIyZXIzWm9UNGhHTW1xM21RTjhrSnlNZExuZ2VEYjRkZ2hjZ25IaFo0OF9weG9MMFNiMUxXdU8td2drUFU0Tm9GQkg1RG85MWpCd0k?oc=5",
+   "source": "AD.nl",
+   "published": "Fri, 07 Jun 2024 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "0f9128a9c99b34a9",
+   "query": "centrient_core",
+   "route": "google:en",
+   "lang": "en",
+   "title": "Antibiotics Producer Warns ‘Buy European’ Rules Could Create Quasi-Monopoly - The Capitol Forum",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR1p5X2VRT2VKWUdHSGZ6QTI2QjZ3cGtIY25NZjFkVU5QUHU4WFFQUldFdW45V3dZRFhFRXlxTGVBdldhVWpvRWJEVHRGNjdjbWxObHh4NmpVU1I5d0Znak5xMlQ1b29IdFRNQjhZb28tWWhKanlhYjB3eS1oTFctcE8wNC1zX2xiVFQ2S3hYOXBTdlFsVEpsd0xJNGFEWmY1ZnBBUw?oc=5",
+   "source": "The Capitol Forum",
+   "published": "Tue, 25 Aug 2026 07:00:00 GMT",
+   "trip": false
+  },
   {
    "id": "bab28e138cc66d89",
    "query": "cspc",
@@ -565,15 +609,15 @@
   }
  ],
  "counts_this_run": {
-  "centrient_core": 4,
+  "centrient_core": 3,
   "tul": 0,
-  "chuanning": 0,
+  "chuanning": 1,
   "anglikang": 0,
-  "ncpc": 1,
+  "ncpc": 0,
   "aurobindo": 0,
-  "weiqida": 1,
+  "weiqida": 0,
   "lukang": 0,
-  "cspc": 1,
+  "cspc": 0,
   "chain_6apa": 0,
   "chain_pensalt": 0,
   "chain_7adca": 0,
