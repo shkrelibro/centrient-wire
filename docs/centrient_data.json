@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:37:09Z",
+ "generated_at": "2026-12-10T06:51:21Z",
  "ran": {
   "news": true,
   "data": true,
@@ -7,8 +7,8 @@
   "monthly": false
  },
  "statuses": {
-  "news": "13 new across 18 queries; 3 rotated out this hour",
-  "regulators": "reg_fda_ia_6640=skipped (rotation); reg_fda_ia_6678=skipped (rotation); reg_edqm_ceps=skipped (rotation); reg_dgft=skipped (rotation); reg_ema_news=skipped (rotation); reg_mhra_alerts=skipped (rotation); reg_pib=skipped (rotation); reg_fedreg=skipped (rotation); reg_gacc_monthly=skipped (rotation); reg_nhsa=skipped (rotation); reg_mee=skipped (rotation); reg_cbgmeb=skipped (rotation); reg_cma_train=skipped (rotation); reg_whopq=skipped (rotation)",
+  "news": "21 new across 21 queries",
+  "regulators": "reg_fda_ia_6640=unchanged; reg_fda_ia_6678=unchanged; reg_edqm_ceps=unchanged; reg_dgft=CHANGED [JS shell flaps the hash - demoted from trip Oct-26; MIP paging comes from the policy_mip news query]; reg_ema_news=CHANGED; reg_mhra_alerts=ok (6 new); reg_pib=ok (0 new); reg_fedreg=ok (0 new); reg_gacc_monthly=unchanged; reg_nhsa=skipped (rotation); reg_mee=skipped (rotation); reg_cbgmeb=skipped (rotation); reg_cma_train=skipped (rotation); reg_whopq=skipped (rotation)",
   "chemicalbook": "partial: cb_cefalexin_rmb_t: no price pattern; cb_amoxicillin_rmb_t: no price pattern; cb_pengK_rmb_t: no price pattern; cb_pengK_ind_rmb_t: no price pattern; cb_7adca_rmb_t: no price pattern",
   "pharmacompass": "empty",
   "fx": "ok",
@@ -21,21 +21,17 @@
  "series": {
   "cb_6apa_rmb_t": {
    "latest": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "value": 330000.0,
     "unit": "RMB/t (list quote)"
    },
    "prev": {
-    "date": "2026-12-04",
+    "date": "2026-12-08",
     "value": 330000.0
    },
    "delta_pct": 0.0,
    "source": "https://m.chemicalbook.com/priceindex_cb1410046.htm",
    "history_tail": [
-    {
-     "date": "2026-11-27",
-     "value": 330000.0
-    },
     {
      "date": "2026-11-30",
      "value": 330000.0
@@ -71,26 +67,26 @@
     {
      "date": "2026-12-08",
      "value": 330000.0
+    },
+    {
+     "date": "2026-12-09",
+     "value": 330000.0
     }
    ]
   },
   "dce_corn_rmb_t": {
    "latest": {
-    "date": "2026-12-09",
-    "value": 2136.0,
+    "date": "2026-12-10",
+    "value": 2147.0,
     "unit": "RMB/t (rt last/settle)"
    },
    "prev": {
-    "date": "2026-12-08",
-    "value": 2141.0
+    "date": "2026-12-09",
+    "value": 2136.0
    },
-   "delta_pct": -0.2,
+   "delta_pct": 0.5,
    "source": "sina:hq:nf_C0",
    "history_tail": [
-    {
-     "date": "2026-11-30",
-     "value": 2167.0
-    },
     {
      "date": "2026-12-01",
      "value": 2160.0
@@ -126,26 +122,26 @@
     {
      "date": "2026-12-09",
      "value": 2136.0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2147.0
     }
    ]
   },
   "dce_cornstarch_rmb_t": {
    "latest": {
-    "date": "2026-12-09",
-    "value": 2388.0,
+    "date": "2026-12-10",
+    "value": 2393.0,
     "unit": "RMB/t (rt last/settle)"
    },
    "prev": {
-    "date": "2026-12-08",
-    "value": 2402.0
+    "date": "2026-12-09",
+    "value": 2388.0
    },
-   "delta_pct": -0.6,
+   "delta_pct": 0.2,
    "source": "sina:hq:nf_CS0",
    "history_tail": [
-    {
-     "date": "2026-11-30",
-     "value": 2447.0
-    },
     {
      "date": "2026-12-01",
      "value": 2423.0
@@ -181,6 +177,10 @@
     {
      "date": "2026-12-09",
      "value": 2388.0
+    },
+    {
+     "date": "2026-12-10",
+     "value": 2393.0
     }
    ]
   },
@@ -191,16 +191,12 @@
     "unit": "CNY per USD (ECB)"
    },
    "prev": {
-    "date": "2026-12-07",
-    "value": 6.6657
+    "date": "2026-12-09",
+    "value": 6.6744
    },
-   "delta_pct": 0.1,
+   "delta_pct": 0.0,
    "source": "api.frankfurter.dev",
    "history_tail": [
-    {
-     "date": "2026-11-27",
-     "value": 6.6544
-    },
     {
      "date": "2026-11-30",
      "value": 6.6525
@@ -236,6 +232,10 @@
     {
      "date": "2026-12-09",
      "value": 6.6744
+    },
+    {
+     "date": "2026-12-09",
+     "value": 6.6744
     }
    ]
   },
@@ -246,16 +246,12 @@
     "unit": "EUR per USD (ECB)"
    },
    "prev": {
-    "date": "2026-12-07",
-    "value": 0.92039
+    "date": "2026-12-09",
+    "value": 0.91912
    },
-   "delta_pct": -0.1,
+   "delta_pct": 0.0,
    "source": "api.frankfurter.dev",
    "history_tail": [
-    {
-     "date": "2026-11-27",
-     "value": 0.91266
-    },
     {
      "date": "2026-11-30",
      "value": 0.91794
@@ -287,6 +283,10 @@
     {
      "date": "2026-12-07",
      "value": 0.92039
+    },
+    {
+     "date": "2026-12-09",
+     "value": 0.91912
     },
     {
      "date": "2026-12-09",
