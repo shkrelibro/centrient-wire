@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-18T21:56:56Z",
+ "generated_at": "2026-12-19T01:16:16Z",
  "window_hours": 36,
  "items": [
+  {
+   "id": "6366e365e059f73c",
+   "query": "weiqida",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "我国是全球最大6-APA生产国 市场呈现寡头垄断格局 - 新思界产业研究中心",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42cUw3NGUyS2hEaVBvbWxYNkp6cG9wSHlXaWloR0d4UnphVVh4VnlqQUN4NzN4RG5memVqTklzZWdFdUN5QjRUSE5KS21GdlVlYnM4cklMd1NTUVl2UXBRSDJZVjBJdjBrSjBOaFdKWmthRm1SOFE?oc=5",
+   "source": "新思界产业研究中心",
+   "published": "Tue, 01 Jun 2021 07:00:00 GMT",
+   "trip": false
+  },
+  {
+   "id": "0394bfebfa9424e3",
+   "query": "ncpc",
+   "route": "google:zh",
+   "lang": "zh",
+   "title": "华北制药：融资净偿还325.11万元，融资余额2.1亿元 - 东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ya1Uwd2haNHhSRWtsYUJTRmVuMU1jTDdzNTVib1hzOGw5WUZBMDJSWU1ZX0luUmt3d01OYTB2U290R3I1TEVOWHJHTzJ1ZjVQb21heGdCMUhCV0hkY3ZVVEZtYw?oc=5",
+   "source": "东方财富",
+   "published": "Fri, 18 Dec 2026 23:59:32 GMT",
+   "trip": false
+  },
   {
    "id": "41eb32a42e5a0bb3",
    "query": "aurobindo",
@@ -664,15 +686,13 @@
   }
  ],
  "counts_this_run": {
-  "centrient": 0,
   "centrient_core": 0,
   "tul": 0,
   "chuanning": 0,
   "anglikang": 0,
-  "ncpc": 0,
-  "aurobindo": 1,
-  "sandoz": 0,
-  "weiqida": 0,
+  "ncpc": 1,
+  "aurobindo": 0,
+  "weiqida": 1,
   "lukang": 0,
   "cspc": 0,
   "chain_6apa": 0,
@@ -682,18 +702,17 @@
   "chain_en": 0,
   "conduct_cn": 0,
   "policy_mip": 0,
-  "policy_eu": 0,
   "credit": 0
  },
  "errors_this_run": [],
  "regulator_watch": {
-  "reg_fda_ia_6640": "unchanged",
-  "reg_fda_ia_6678": "unchanged",
+  "reg_fda_ia_6640": "skipped (rotation)",
+  "reg_fda_ia_6678": "skipped (rotation)",
   "reg_edqm_ceps": "skipped (rotation)",
   "reg_dgft": "skipped (rotation)",
   "reg_ema_news": "skipped (rotation)",
   "reg_mhra_alerts": "skipped (rotation)",
-  "reg_pib": "ok (0 new)",
+  "reg_pib": "skipped (rotation)",
   "reg_fedreg": "skipped (rotation)",
   "reg_gacc_monthly": "skipped (rotation)",
   "reg_nhsa": "skipped (rotation)",
