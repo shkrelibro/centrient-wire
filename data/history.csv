@@ -437,3 +437,8 @@ fx_usdcny,2026-12-21,6.7042,CNY per USD (ECB),api.frankfurter.dev,,2026-12-22T11
 fx_usdeur,2026-12-21,0.93397,EUR per USD (ECB),api.frankfurter.dev,,2026-12-22T11:33:31Z
 dce_corn_rmb_t,2026-12-22,2151.0,RMB/t (rt last/settle),sina:hq:nf_C0,,2026-12-22T11:33:31Z
 dce_cornstarch_rmb_t,2026-12-22,2390.0,RMB/t (rt last/settle),sina:hq:nf_CS0,,2026-12-22T11:33:31Z
+cb_6apa_rmb_t,2026-12-22,330000.0,RMB/t (list quote),https://m.chemicalbook.com/priceindex_cb1410046.htm,,2026-12-23T07:13:58Z
+fx_usdcny,2026-12-22,6.7065,CNY per USD (ECB),api.frankfurter.dev,,2026-12-23T07:13:58Z
+fx_usdeur,2026-12-22,0.93545,EUR per USD (ECB),api.frankfurter.dev,,2026-12-23T07:13:58Z
+dce_corn_rmb_t,2026-12-23,2138.0,RMB/t (rt last/settle),sina:hq:nf_C0,,2026-12-23T07:13:58Z
+dce_cornstarch_rmb_t,2026-12-23,2379.0,RMB/t (rt last/settle),sina:hq:nf_CS0,,2026-12-23T07:13:58Z
